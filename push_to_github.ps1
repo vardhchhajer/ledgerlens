@@ -1,17 +1,17 @@
-# Push script for Vardh (Teammate 1)
+# Push script for Jheel (Teammate 2)
 param(
     [string]$RepoUrl = ""
 )
 
 Write-Host "==========================================================" -ForegroundColor Cyan
-Write-Host "  LedgerLens Git Push Utility - Vardh (Teammate 1)" -ForegroundColor Cyan
+Write-Host "  LedgerLens Git Push Utility - Jheel (Teammate 2)" -ForegroundColor Cyan
 Write-Host "==========================================================" -ForegroundColor Cyan
 
 # Set local Git author credentials for this repo
-git config user.name "Vardh"
-git config user.email "vardhman8949@gmail.com"
+git config user.name "Jheel"
+git config user.email "jheel@users.noreply.github.com"
 
-Write-Host "Local Git user configured as: Vardh <vardhman8949@gmail.com>" -ForegroundColor Green
+Write-Host "Local Git user configured as: Jheel <jheel@users.noreply.github.com>" -ForegroundColor Green
 
 if (-not $RepoUrl) {
     $currentRemote = git remote get-url origin 2>$null
@@ -46,7 +46,7 @@ git push -u origin main
 
 if ($LASTEXITCODE -eq 0) {
     Write-Host "==========================================================" -ForegroundColor Green
-    Write-Host "SUCCESS: Code pushed to GitHub successfully by Vardh!" -ForegroundColor Green
+    Write-Host "SUCCESS: Code pushed to GitHub successfully by Jheel!" -ForegroundColor Green
     Write-Host "==========================================================" -ForegroundColor Green
 } else {
     Write-Host "Push failed. If the remote repository already contains commits, you may need to force push or pull first." -ForegroundColor Red
