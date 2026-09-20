@@ -1,0 +1,19 @@
+transaction_id,entry_date,amount,counterparty_name,description
+tx_01,2024-01-02,150.00,Office Supplies Co,Stationery and printer cartridges
+tx_02,2024-01-03,2400.00,Acme Corp,Monthly IT support services
+tx_03,2024-01-05,75.50,Coffee Shop,Client meeting catering
+tx_04,2024-01-06,300.00,Software Subscriptions,Cloud storage billing
+tx_05,2024-01-08,1250.00,Consulting Inc,Business advisory fee
+tx_06,2024-01-10,45.00,Delivery Service,Courier charges
+tx_07,2024-01-11,890.00,Tech Hardware Ltd,Monitor replacement
+tx_08,2024-01-12,500.00,Cleaning Service,Office cleaning contract
+tx_09,2024-01-15,4800.00,Vendor Alpha,Equipment maintenance payment
+tx_10,2024-01-15,4800.00,Vendor Alpha,Equipment maintenance payment duplicate
+tx_11,2024-01-18,3200.00,Logistics Express,Freight delivery invoice
+tx_12,2024-01-19,3200.00,Logistics Express,Freight delivery invoice follow-up
+tx_13,2024-01-20,75000.00,Capital Equipment Corp,Heavy machinery acquisition
+tx_14,2024-01-22,9999.99,Strange Consultants,Management fee retainer
+tx_15,2024-01-25,180.00,Telecom Provider,Internet and broadband plan
+tx_16,2024-01-27,420.00,Marketing Agency,Social media advertising
+tx_17,2024-01-28,950.00,Legal Advisors LLP,Contract review retainer
+tx_18,2024-01-30,210.00,Utility Electric Co,Monthly power utility bill
