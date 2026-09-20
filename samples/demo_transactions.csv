@@ -1,0 +1,15 @@
+Voucher No,Date,Ledger,Party,Amount,Dr/Cr,Reference No,Narration,Posting Timestamp,Taxable Amount,GST Amount,GST Rate
+V-001,2026-04-01,Office Supplies,Stationery Hub,1250,Dr,INV-001,Monthly stationery,2026-04-01 10:15,1250,225,18
+V-002,2026-04-03,Travel Expense,City Cabs,980,Dr,CAB-102,Client travel,2026-04-03 11:00,0,0,0
+V-003,2026-04-05,Professional Fees,Advisory Partners,15000,Dr,ADV-301,Monthly advisory,2026-04-05 09:30,15000,2700,18
+V-004,2026-04-08,Sales,Northwind Retail,45000,Cr,SO-401,April sale,2026-04-08 14:10,45000,8100,18
+V-005,2026-04-10,Office Supplies,Stationery Hub,1325,Dr,INV-002,Printer consumables,2026-04-10 10:30,1325,238.5,18
+V-006,2026-04-12,Bank Charges,National Bank,450,Dr,BNK-0412,Account service fee,2026-04-12 16:10,0,0,0
+V-007,2026-04-15,Marketing Expense,Creative Works,8000,Dr,MKT-151,Campaign materials,2026-04-15 12:20,8000,1440,18
+V-008,2026-04-18,Sales,Northwind Retail,39250,Cr,SO-402,April sale,2026-04-18 15:40,39250,7065,18
+V-009,2026-04-20,Travel Expense,City Cabs,980,Dr,CAB-102,Client travel review,2026-04-20 09:00,0,0,0
+V-010,2026-04-22,Professional Fees,Advisory Partners,15000,Dr,ADV-301,Monthly advisory review,2026-04-22 09:10,15000,2700,18
+V-011,2026-04-25,Intercompany Clearing,Group Services,25000,Dr,IC-2501,Intercompany settlement,2026-04-25 10:00,0,0,0
+V-012,2026-04-28,Intercompany Clearing,Group Services,25000,Cr,IC-2502,Intercompany settlement reversal,2026-04-28 11:00,0,0,0
+V-013,2026-04-30,Marketing Expense,Creative Works,28000,Dr,MKT-301,Month-end campaign adjustment,2026-05-12 10:00,28000,5040,18
+V-014,2026-04-30,Office Supplies,Stationery Hub,2000,Dr,INV-003,Month-end stock adjustment,2026-04-30 17:00,2000,360,18

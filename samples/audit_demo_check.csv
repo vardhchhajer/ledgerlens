@@ -1,0 +1,25 @@
+Voucher No,Date,Ledger,Party,Amount,Dr/Cr,Reference No,Narration,Posting Timestamp,Taxable Amount,GST Amount,GST Rate
+AUD-001,2026-04-01,Office Supplies,Paper Point,1250,Dr,PP-1001,Monthly stationery purchase,2026-04-01 09:15,1250,225,18
+AUD-002,2026-04-02,Travel Expense,Metro Cabs,840,Dr,CAB-201,Client meeting travel,2026-04-02 10:20,0,0,0
+AUD-003,2026-04-03,Professional Fees,Ledger Advisory,18000,Dr,ADV-301,Monthly compliance support,2026-04-03 11:10,18000,3240,18
+AUD-004,2026-04-04,Sales,Harbor Retail,32500,Cr,SO-401,Invoice settlement,2026-04-04 14:00,32500,5850,18
+AUD-005,2026-04-05,Utilities,Power Grid,4600,Dr,UTL-405,Electricity charge,2026-04-05 12:00,0,0,0
+AUD-006,2026-04-07,Office Supplies,Paper Point,1450,Dr,PP-1002,Printer consumables,2026-04-07 09:30,1450,261,18
+AUD-007,2026-04-08,Marketing Expense,Northstar Media,7200,Dr,MKT-208,Campaign artwork,2026-04-08 13:00,7200,1296,18
+AUD-008,2026-04-09,Sales,Harbor Retail,28750,Cr,SO-402,Invoice settlement,2026-04-09 15:10,28750,5175,18
+AUD-009,2026-04-10,Bank Charges,National Bank,550,Dr,BNK-410,Account service fee,2026-04-10 16:15,0,0,0
+AUD-010,2026-04-11,Travel Expense,Metro Cabs,840,Dr,CAB-201,Client meeting travel review,2026-04-11 10:20,0,0,0
+AUD-011,2026-04-12,Professional Fees,Ledger Advisory,18000,Dr,ADV-301,Monthly compliance support review,2026-04-12 11:10,18000,3240,18
+AUD-012,2026-04-14,Repairs and Maintenance,FixRight Services,6200,Dr,FR-514,Air conditioner servicing,2026-04-14 12:30,6200,1116,18
+AUD-013,2026-04-15,Intercompany Clearing,Group Services,25000,Dr,IC-1501,Intercompany settlement,2026-04-15 09:00,0,0,0
+AUD-014,2026-04-17,Intercompany Clearing,Group Services,25000,Cr,IC-1701,Intercompany settlement reversal,2026-04-17 09:30,0,0,0
+AUD-015,2026-04-18,Inventory Purchase,Supply Depot,21500,Dr,SD-718,Stock replenishment,2026-04-18 11:45,21500,3870,18
+AUD-016,2026-04-19,Sales,Harbor Retail,34800,Cr,SO-403,Invoice settlement,2026-04-19 14:20,34800,6264,18
+AUD-017,2026-04-20,Office Supplies,Paper Point,1100,Dr,PP-1003,Stationery purchase,2026-04-20 10:10,1100,198,18
+AUD-018,2026-04-21,Marketing Expense,Northstar Media,7600,Dr,MKT-221,Campaign copywriting,2026-04-21 13:15,7600,1368,18
+AUD-019,2026-04-22,Travel Expense,Metro Cabs,920,Dr,CAB-222,Airport transfer,2026-04-22 17:00,0,0,0
+AUD-020,2026-04-23,Professional Fees,Ledger Advisory,16500,Dr,ADV-323,Tax filing consultation,2026-04-23 10:00,16500,2970,18
+AUD-021,2026-04-24,Inventory Purchase,Supply Depot,20000,Dr,SD-724,Stock adjustment review,2026-05-08 10:00,20000,1200,18
+AUD-022,2026-04-26,Office Supplies,Paper Point,1350,Dr,PP-1004,Stationery purchase,2026-04-26 09:20,1350,243,18
+AUD-023,2026-04-28,Marketing Expense,Northstar Media,8100,Dr,MKT-228,Campaign placement,2026-04-28 14:10,8100,1458,18
+AUD-024,2026-04-30,Marketing Expense,Northstar Media,30000,Dr,MKT-430,Month-end campaign adjustment,2026-04-30 17:45,30000,5400,18
