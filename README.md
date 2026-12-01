@@ -4,17 +4,6 @@ A complete, enterprise-grade audit-planning and review platform for Chartered Ac
 
 ---
 
-## 👥 Engineering Team & Contributions
-
-| Contributor | Role | Domain Modules | Contribution |
-| :--- | :--- | :--- | :--- |
-| **Vardh** (Lead) | Lead Developer & Architect | Data Ingestion, Cleaning Pipeline, Isolation Forest ML, SHAP Engine, FastAPI Server, Session Storage, E2E Test Suite | **~75% (Primary Core Engine)** |
-| **Jheel** | Anomaly Detection Specialist | Benford's Law Chi-Square Engine, Duplicate Transaction Detection, Pattern Filter Rules | **~8%** |
-| **Rikhav** | Risk Scoring Engineer | Composite Risk Scoring Engine, Weighted Signal Aggregation, Risk Tiering (High/Med/Low) | **~8%** |
-| **Diya** | Frontend & UI Engineer | Next.js 16 Review Platform, Interactive Streamlit Dashboard, Anomaly Charts, Worklist UI | **~9%** |
-
----
-
 ## 🚀 Quick Start
 
 ### 1. Backend Service (FastAPI)
